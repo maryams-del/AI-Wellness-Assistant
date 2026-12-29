@@ -69,7 +69,8 @@ AIWellnessAssistant_CODE/
 1. **Clone & navigate**
 
     ```bash
-    git clone https://github.com/theailanguage/a2a_samples.git
+    git clone https://github.com/maryams-del/AI-Wellness-Assistant.git
+    cd AI-Wellness-Assistant/AIWellnessAssistant_CODE
     ```
 
 2. **Create & activate a venv**
@@ -89,7 +90,7 @@ AIWellnessAssistant_CODE/
 
     Create `.env` at the project root:
     ```bash
-    echo "GOOGLE_API_KEY=AIzaSyANqJ-Zgtjru2C3oMmpx_mQDgjSVD6Dvmk" > .env
+    echo "GOOGLE_API_KEY=your_api_key_here" > .env
     ```
 
 ---
